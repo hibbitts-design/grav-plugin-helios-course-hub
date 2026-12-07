@@ -1,3 +1,9 @@
+# v1.3.29
+## 12/07/2026
+
+1. [](#improved)
+    * The demo pages match the Helios Course Hub skeleton's example courses, course images and Read Me page
+
 # v1.3.28
 ## 11/26/2026
 
